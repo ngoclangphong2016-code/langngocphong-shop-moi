@@ -1,6 +1,6 @@
-# LANGNGOCPHONG — Website bán hàng quà tặng
+# Lê Phượng Ruby Kit — Website bán hàng quà tặng
 
-Website bán quà Tết, quà sinh nhật và quà ngày lễ của LANGNGOCPHONG.
+Website bán quà Tết, quà sinh nhật và quà ngày lễ của Lê Phượng Ruby Kit.
 Liên hệ/Zalo: 0824 392 568 · 0368 339 453
 
 Toàn bộ website nằm trong một file `index.html` (hình ảnh đã nhúng sẵn trong file).
